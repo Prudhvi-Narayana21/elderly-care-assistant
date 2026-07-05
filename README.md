@@ -114,7 +114,7 @@ The narration script for presenting this project is located in [DEMO_SCRIPT.txt]
    git add .
    git commit -m "Initial commit: elderly-care-assistant ADK agent"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/elderly-care-assistant.git
+   git remote add origin https://github.com/Prudhvi-Narayana21/elderly-care-assistant.git
    git push -u origin main
    ```
 
