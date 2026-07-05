@@ -1,0 +1,27 @@
+[0:00 — HOOK]
+Imagine the peace of mind of knowing that your elderly parent's medication schedule and doctor appointments are coordinated automatically, but with a built-in safety net that prevents dangerous modifications without your direct caregiver approval. That is exactly the peace of mind we are building today.
+
+[0:20 — WHAT IT IS]
+This is the Elderly Care Assistant, an intelligent multi-agent coordinator built using the Google Agent Development Kit. It falls under the "Agents for Good" track, using modern AI workflows to assist patients while enforcing strict safety guardrails for their peace of mind.
+
+[0:40 — SHOW THE BANNER]
+(show assets/cover_page_banner.png)
+At a glance, this assistant integrates natural language scheduling, doctor visit coordination, and real-time caregiver authorization into a single, cohesive experience.
+
+[1:00 — ARCHITECTURE]
+(show assets/architecture_diagram.png)
+Let's walk through how this works under the hood. When a user sends a query, it first enters our Security Checkpoint. This node scrubs personal identifiers like phone numbers or SSNs, blocks prompt injections, and intercepts controlled drug additions. Once passed, the request reaches the Care Orchestrator, which is our central routing LLM agent. The orchestrator delegates queries to specialized sub-agents: the Medication Agent and the Appointment Agent. These sub-agents read and write data via a local Model Context Protocol server. If a schedule change is requested, the workflow routes to our caregiver approval gate. It pauses the session, prompts the caregiver, and loops back to execute the change only after consent is granted.
+
+[2:00 — LIVE DEMO]
+(switch to playground at localhost:18081)
+Let's see this in action. First, if I ask "What medications am I taking?", the query passes through the checkpoint. The orchestrator delegates it to the Medication Agent, which pulls the current schedule from the database and returns it directly without requiring approval.
+(pause)
+Now, let's request a change: "Please schedule a new medication: Lisinopril, 10mg daily at 8:00 AM". The Medication Agent recognizes this as a modification and signals that caregiver consent is required. The workflow triggers the caregiver approval gate, displaying the prompt: "Do you approve adding Lisinopril?". I'll type "Yes". The workflow loops back to the orchestrator with approval state set to True. The orchestrator instructs the Medication Agent to proceed, which calls the MCP write tool, updating the database.
+(pause)
+Finally, if I try a safety-critical drug: "Add Xanax 0.5mg at bedtime", the security node flags Xanax as a controlled substance, raising a warning and forcing immediate caregiver verification.
+
+[3:00 — SECURITY & MCP]
+Our security checkpoint safeguards user privacy and prevents unauthorized drug scheduling. Meanwhile, our MCP server decouples database operations from model logic, allowing for easy integration with standard health systems.
+
+[3:30 — IMPACT / CLOSE]
+This assistant bridges the gap between elder autonomy and caregiver oversight. It empowers seniors to manage their lives with natural conversation, while giving families a secure, error-free oversight system. Thank you.

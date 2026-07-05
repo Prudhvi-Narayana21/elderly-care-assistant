@@ -1,0 +1,158 @@
+WARNING: The --reload flag is not supported on Windows because it forces Uvicorn to use SelectorEventLoop, which does not support subprocesses (needed for executing tools). Forcing --no-reload.
+2026-07-05 16:19:34,544 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-07-05 16:19:34,544 - INFO - local_storage.py:88 - Using per-agent session storage rooted at C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant
+2026-07-05 16:19:34,545 - INFO - local_storage.py:120 - Using per-agent artifact storage rooted at C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\cli\fast_api.py:553: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\auth\credential_service\in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [3332]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56726 - "GET / HTTP/1.1" 404 Not Found
+2026-07-05 16:19:34,840 - INFO - local_storage.py:64 - Creating local session service at C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\app\.adk\session.db
+2026-07-05 16:19:34,858 - INFO - api_server.py:860 - New session created: 2fb86b8c-166d-4e3b-8c2c-f218241468db
+INFO:     127.0.0.1:56727 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+2026-07-05 16:19:34,878 - INFO - envs.py:83 - Loaded .env file for app at C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.env
+2026-07-05 16:19:34,880 - INFO - envs.py:83 - Loaded .env file for app at C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.env
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\features\_feature_decorator.py:72: UserWarning: [EXPERIMENTAL] feature FeatureName.PLUGGABLE_AUTH is enabled.
+  check_feature_enabled()
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\app\agent.py:280: UserWarning: [EXPERIMENTAL] ResumabilityConfig: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  resumability_config=ResumabilityConfig(is_resumable=True)
+INFO:     127.0.0.1:56729 - "POST /run_sse HTTP/1.1" 200 OK
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\models\llm_request.py:256: UserWarning: [EXPERIMENTAL] feature FeatureName.JSON_SCHEMA_FOR_FUNC_DECL is enabled.
+  declaration = tool._get_declaration()
+2026-07-05 16:19:35,584 - INFO - google_llm.py:208 - Sending out request, model: gemini-2.5-flash-lite, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-07-05 16:19:36,873 - INFO - google_llm.py:277 - Response received from the model.
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\tools\mcp_tool\mcp_toolset.py:314: UserWarning: [EXPERIMENTAL] feature FeatureName._MCP_GRACEFUL_ERROR_HANDLING is enabled.
+  session = await self._mcp_session_manager.create_session(
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\features\_feature_decorator.py:72: UserWarning: [EXPERIMENTAL] feature FeatureName.PLUGGABLE_AUTH is enabled.
+  check_feature_enabled()
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\app\agent.py:280: UserWarning: [EXPERIMENTAL] ResumabilityConfig: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  resumability_config=ResumabilityConfig(is_resumable=True)
+2026-07-05 16:19:39,170 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\rich\logging.py
+2026-07-05 16:19:39,185 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\rich\_windows.py
+2026-07-05 16:19:39,189 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\rich\_win32_console.py
+2026-07-05 16:19:39,221 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\rich\_windows_renderer.py
+[07/05/26 16:19:39] INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\features\_feature_decorator.py:72: UserWarning: [EXPERIMENTAL] feature FeatureName.BASE_AUTHENTICATED_TOOL is enabled.
+  check_feature_enabled()
+2026-07-05 16:19:39,865 - INFO - google_llm.py:208 - Sending out request, model: gemini-2.5-flash-lite, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-07-05 16:19:41,124 - INFO - google_llm.py:277 - Response received from the model.
+2026-07-05 16:19:41,127 - INFO - runners.py:2184 - Closing runner...
+2026-07-05 16:19:41,127 - INFO - runners.py:2160 - Closing toolset: McpToolset
+2026-07-05 16:19:41,569 - INFO - runners.py:2163 - Successfully closed toolset: McpToolset
+2026-07-05 16:19:41,569 - INFO - runners.py:2197 - Runner closed.
+2026-07-05 16:19:42,140 - INFO - google_llm.py:208 - Sending out request, model: gemini-2.5-flash-lite, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-07-05 16:19:43,383 - INFO - google_llm.py:277 - Response received from the model.
+2026-07-05 16:19:43,444 - ERROR - _node_runner.py:147 - Node execution failed with exception
+Traceback (most recent call last):
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 129, in run
+    await self._execute_node(ctx, node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 248, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 262, in _run_node_loop
+    async for event in agen:
+      self._track_event_in_context(event, ctx)
+      await self._enqueue_event(event, ctx)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 215, in run
+    node_input = self._validate_input_data(node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 159, in _validate_input_data
+    return self._validate_schema(data, self.input_schema)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 140, in _validate_schema
+    validated = TypeAdapter(schema).validate_python(data)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\pydantic\type_adapter.py", line 441, in validate_python
+    return self.validator.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        object,
+        ^^^^^^^
+    ...<6 lines>...
+        by_name=by_name,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for Content
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='[APPROVE: add Lisinopril 10mg Daily]', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/model_attributes_type
+2026-07-05 16:19:43,462 - ERROR - runners.py:839 - Root node elderly_care_assistant failed.
+Traceback (most recent call last):
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\runners.py", line 835, in _cleanup_root_task
+    await task
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\runners.py", line 580, in _drive_root_node
+    raise ctx.error
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 129, in run
+    await self._execute_node(ctx, node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 248, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 262, in _run_node_loop
+    async for event in agen:
+      self._track_event_in_context(event, ctx)
+      await self._enqueue_event(event, ctx)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 215, in run
+    node_input = self._validate_input_data(node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 159, in _validate_input_data
+    return self._validate_schema(data, self.input_schema)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 140, in _validate_schema
+    validated = TypeAdapter(schema).validate_python(data)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\pydantic\type_adapter.py", line 441, in validate_python
+    return self.validator.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        object,
+        ^^^^^^^
+    ...<6 lines>...
+        by_name=by_name,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for Content
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='[APPROVE: add Lisinopril 10mg Daily]', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/model_attributes_type
+2026-07-05 16:19:43,469 - ERROR - api_server.py:1582 - Error in event_generator: 1 validation error for Content
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='[APPROVE: add Lisinopril 10mg Daily]', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/model_attributes_type
+Traceback (most recent call last):
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\cli\api_server.py", line 1554, in event_generator
+    async for event in agen:
+    ...<25 lines>...
+        yield f"data: {sse_event}\n\n"
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\runners.py", line 1054, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\runners.py", line 594, in _run_node_async
+    await self._cleanup_root_task(task, self.agent.name)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\runners.py", line 835, in _cleanup_root_task
+    await task
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\runners.py", line 580, in _drive_root_node
+    raise ctx.error
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 129, in run
+    await self._execute_node(ctx, node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 248, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 262, in _run_node_loop
+    async for event in agen:
+      self._track_event_in_context(event, ctx)
+      await self._enqueue_event(event, ctx)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 215, in run
+    node_input = self._validate_input_data(node_input)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 159, in _validate_input_data
+    return self._validate_schema(data, self.input_schema)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 140, in _validate_schema
+    validated = TypeAdapter(schema).validate_python(data)
+  File "C:\Users\varan\OneDrive\Desktop\adk - worksspace\elderly-care-assistant\.venv\Lib\site-packages\pydantic\type_adapter.py", line 441, in validate_python
+    return self.validator.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        object,
+        ^^^^^^^
+    ...<6 lines>...
+        by_name=by_name,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for Content
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='[APPROVE: add Lisinopril 10mg Daily]', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/model_attributes_type
